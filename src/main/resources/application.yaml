@@ -1,0 +1,21 @@
+spring:
+  application:
+    name: tripsync
+
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://ep-small-glade-bo4bj3e4-pooler.c-11.us-east-2.aws.neon.tech/neondb?sslmode=require&channel_binding=require}
+    username: ${DB_USERNAME:neondb_owner}
+    password: ${DB_PASSWORD}
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    show-sql: true
+    hibernate:
+      ddl-auto: validate
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+    open-in-view: false
+
+  main:
+    banner-mode: off
